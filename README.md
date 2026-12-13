@@ -1,11 +1,9 @@
-<p align="center">
+<p align="left">
   <a href="https://shaohao011.github.io/"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/research-banner.png">
-    <img width="100%" src="assets/research-banner-animated.gif" alt="Shaohao Rui · Video generation and interactive world models">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/transparent-name.png">
+    <img width="298" src="assets/transparent-name.gif" alt="Shaohao Rui">
   </picture></a>
 </p>
-
-**Core Contributor and Project Leader** at [LynnReal](https://github.com/LynnReal-AI).
 
 **Current focus:** Video generation, interactive world models, and diffusion acceleration.
 
