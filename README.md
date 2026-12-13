@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://shaohao011.github.io/"><strong>Homepage</strong></a> &nbsp;·&nbsp;
   <a href="https://scholar.google.com/citations?user=75EJxB4AAAAJ">Google Scholar</a> &nbsp;·&nbsp;
-  <a href="https://github.com/LynnReal-AI">LynnReal AI</a>
+  <a href="https://github.com/LynnReal-AI">LynnReal AI</a> &nbsp;·&nbsp;
+  <a href="https://x.com/ShaohaoR32704">X / Twitter</a>
 </p>
 
 Controllable video generation, interactive world models, and faster diffusion inference.
